@@ -39,18 +39,36 @@ Configuração e evolução do **DIO Agent** no **Hermes Agent** para atuar de f
 ### 3. Evidências dos Testes
 
 #### Análise e Correção de SQL Injection (`app.py`)
-| Pedido de Análise | Correção Aplicada (Patch) | Pedido de Validação | Confirmação de Mitigação |
-| :---: | :---: | :---: | :---: |
-| ![Pedido de análise](prints/01-pedido-analise-vulnerabilidade.png.png) | ![Patch de correção](prints/02-correcao-codigo.png.png) | ![Pedido de validação](prints/03-pedido-validacao.png.png) | ![Código validado](prints/04-validacao-seguro.png.png) |
+
+**1. Pedido de Análise**
+![Pedido de análise](prints/01-pedido-analise-vulnerabilidade.png.png)
+
+**2. Correção aplicada (Patch)**
+![Patch de correção](prints/02-correcao-codigo.png.png)
+
+**3. Pedido de validação**
+![Pedido de validação](prints/03-pedido-validacao.png.png)
+
+**4. Confirmação de mitigação**
+![Código validado](prints/04-validacao-seguro.png.png)
 
 #### Revisão da Skill (`SKILL.md`) e Cenário Servidor Ubuntu
-| Revisão da Skill (Parte 1) | Revisão da Skill (Parte 2) | Servidor Ubuntu (Parte 1) | Servidor Ubuntu (Parte 2) |
-| :---: | :---: | :---: | :---: |
-| ![Revisão da Skill 1](prints/05-revisao-skills-1.png.png) | ![Revisão da Skill 2](prints/05-revisao-skills-2.png.png) | ![Servidor Ubuntu 1](prints/06-cenario-servidor-ubuntu-1.png.png) | ![Servidor Ubuntu 2](prints/06-cenario-servidor-ubuntu-2.png.png) |
+
+**5. Revisão da Skill — Parte 1**
+![Revisão da Skill 1](prints/05-revisao-skills-1.png.png)
+
+**5. Revisão da Skill — Parte 2**
+![Revisão da Skill 2](prints/05-revisao-skills-2.png.png)
+
+**6. Cenário Servidor Ubuntu — Parte 1**
+![Servidor Ubuntu 1](prints/06-cenario-servidor-ubuntu-1.png.png)
+
+**6. Cenário Servidor Ubuntu — Parte 2**
+![Servidor Ubuntu 2](prints/06-cenario-servidor-ubuntu-2.png.png)
 
 </details>
 
-[^ Voltar ao topo](#bootcamp-cibersegurança--projetos-práticos-com-agente-de-ia)
+[^ Voltar ao topo](#dio-cibersecurity-santander)
 
 ---
 
@@ -65,7 +83,7 @@ Conteúdo será adicionado na próxima etapa do bootcamp.
 
 </details>
 
-[^ Voltar ao topo](#bootcamp-cibersegurança--projetos-práticos-com-agente-de-ia)
+[^ Voltar ao topo](#dio-cibersecurity-santander)
 
 ---
 
@@ -80,4 +98,4 @@ Conteúdo será adicionado na terceira etapa do bootcamp.
 
 </details>
 
-[^ Voltar ao topo](#bootcamp-cibersegurança--projetos-práticos-com-agente-de-ia)
+[^ Voltar ao topo](#dio-cibersecurity-santander)
