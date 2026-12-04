@@ -10,7 +10,7 @@
 | Projeto | Tema | Tópicos Chave | Atalho |
 | :--- | :--- | :--- | :--- |
 | **Projeto 1** | **DIO Agent — Mentor AppSec & Skill de Vulnerabilidades** | SQL Injection, MITRE ATT&CK, Tríade CIA, Skill | [Ver Projeto](#projeto-1-dio-agent---mentor-appsec--skill-de-vulnerabilidades) |
-| **Projeto 2** | *Em breve* | A definir | *Aguardando etapa* |
+| **Projeto 2** | **Simulação de Ransomware e Keylogger em Python (Cenário Hospitalar)** | Ransomware, Fernet, Keylogger, pynput, Blue Team, LGPD | [Ver Projeto](#projeto-2-simulação-de-ransomware-e-keylogger-em-python-cenário-hospitalar) |
 | **Projeto 3** | *Em breve* | A definir | *Aguardando etapa* |
 
 ---
@@ -72,14 +72,53 @@ Configuração e evolução do **DIO Agent** no **Hermes Agent** para atuar de f
 
 ---
 
-## Projeto 2: Em Breve
+## Projeto 2: Simulação de Ransomware e Keylogger em Python (Cenário Hospitalar)
 
-`Tópicos` `Em Breve`
+`Tópicos` `Ransomware` `Fernet` `Keylogger` `pynput` `Blue Team` `LGPD`
 
 <details>
-<summary><strong>Ver Detalhes do Projeto 2</strong></summary>
+<summary><strong>Ver Simulação Completa, Arquivos, Defesa e Evidências</strong></summary>
 
-Conteúdo será adicionado na próxima etapa do bootcamp.
+> ⚠️ **Aviso Legal e Ético:** Simulação educacional executada em diretório isolado (`C:\lab-malware-python`) com exclusão de laboratório configurada e **dados 100% fictícios** (prontuários e exames simulados). Nenhum dado real de pacientes ou credenciais verdadeiras foi utilizado.
+
+### 1. Cenário e Objetivo
+Simular em ambiente controlado o comportamento de um **ransomware** com criptografia simétrica (`Fernet`) e de um **keylogger** com `pynput` aplicados a um cenário fictício de registros hospitalares, avaliando impactos na **Tríade CIA** e na **LGPD** e estruturando contramedidas de **Blue Team**.
+
+### 2. Arquivos Criados e Estrutura
+
+| Arquivo / Pasta | Função no Projeto |
+| :--- | :--- |
+| `ransomware.py` | Gera `chave.key`, criptografa os arquivos fictícios em `arquivos_teste/` via `Fernet` e cria `LEIA_ME_RESGATE.txt` |
+| `descriptografar.py` | Utiliza `chave.key` para restaurar os arquivos fictícios criptografados ao conteúdo original |
+| `keylogger.py` | Registra teclas de teste em `log_teclas.txt` via `pynput` e encerra a execução ao pressionar `ESC` |
+| `arquivos_teste/` | Pasta isolada com arquivos fictícios de prontuários e exames laboratoriais |
+| `prints/` | Capturas de tela das etapas de execução e validação |
+
+### 3. Estratégias de Defesa (Blue Team — Ambiente Hospitalar)
+Em hospitais e clínicas, a indisponibilidade de prontuários ou exames impacta diretamente o atendimento e envolve dados pessoais sensíveis (**LGPD**). As principais defesas incluem:
+
+* **Backups Offline e Imutáveis (Regra 3-2-1):** Permitem restaurar dados críticos sem pagar resgate e reduzem o tempo de inatividade assistencial.
+* **Antivírus / EDR e Sandboxing:** Identificam alterações em massa de arquivos ou captura de teclado e permitem inspecionar amostras em ambiente isolado.
+* **Controle de Acesso e Privilégio Mínimo:** Impede que contas comuns acessem ou modifiquem pastas sensíveis de prontuários e sistemas clínicos.
+* **Segmentação de Rede e Firewall:** Isola áreas críticas da rede hospitalar e restringe comunicações não autorizadas.
+* **MFA e Conscientização contra Phishing:** Reduzem o risco de infecção inicial e impedem o uso isolado de credenciais eventualmente capturadas.
+
+### 4. Evidências dos Testes
+
+**1. Arquivos fictícios antes da criptografia**
+![Arquivos antes da criptografia](prints/01-ransomware-antes.png)
+
+**2. Execução do `ransomware.py`, nota de resgate e arquivos criptografados**
+![Arquivos criptografados](prints/02-ransomware-criptografado.png)
+
+**3. Restauração dos arquivos com `descriptografar.py`**
+![Arquivos restaurados](prints/03-ransomware-restaurado.png)
+
+**4. Execução controlada do `keylogger.py` (encerramento via `ESC`)**
+![Execução do keylogger](prints/04-keylogger-teste.png)
+
+**5. Registro das teclas de teste em `log_teclas.txt`**
+![Log do keylogger](prints/05-keylogger-log.png)
 
 </details>
 
